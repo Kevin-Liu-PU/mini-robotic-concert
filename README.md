@@ -126,9 +126,10 @@ the local machine and are ignored by Git. There is no upload functionality.
   beats. A beat is confirmed 0.13 to 0.16 s after the gesture, which is why the
   clock predicts.
 - From a recorded conducting video both robots played *Arirang* complete: 16 bow
-  strokes and 53 notes. Strike commands left at most 3.3 ms after their beats,
-  and the commanded onsets of the two instruments at bar lines were a median of
-  15 ms apart. These are command times. Acoustic onsets have not been measured.
+  strokes and 53 notes. Strike commands left at most 3.3 ms after their beats.
+  At the bar lines, the commands to the two robots were a median of 55 ms
+  apart, and 207 ms at most. These are command times. The times at which the
+  sounds began have not been measured.
 - Under live conducting the robots follow a steady pulse. Large changes of tempo
   are not yet followed.
 - The four-beat piece has run only with the simulated arm and the strikers
