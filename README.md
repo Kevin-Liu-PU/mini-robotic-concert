@@ -30,9 +30,13 @@ from the conductor.
 
 ## Demo
 
-[Watch the demo](media/demo.mp4). Both robots play *Arirang* from beats
-extracted from a recorded conducting video. The inset shows the conductor with
-the detected bar and beat.
+[Watch the demo](media/demo.mp4). The video explains the system in three steps.
+Then a person conducts *Twinkle, Twinkle, Little Star* and *Arirang* live and
+changes the tempo, and both robots follow. The line under the pictures is the
+tempo that the system reads from the conductor's hand.
+
+The demo was recorded with a later version of the system than the code in this
+repository; see Results and limits.
 
 ## Setup
 
@@ -130,10 +134,15 @@ the local machine and are ignored by Git. There is no upload functionality.
   At the bar lines, the commands to the two robots were a median of 55 ms
   apart, and 207 ms at most. These are command times. The times at which the
   sounds began have not been measured.
-- Under live conducting the robots follow a steady pulse. Large changes of tempo
-  are not yet followed.
-- The four-beat piece has run only with the simulated arm and the strikers
-  switched off.
+- With a later version of the system both pieces were played on the robots
+  under live conducting with changes of tempo, the cello on three open strings:
+  *Twinkle* between 53 and 107 beats per minute, *Arirang* between 43 and 91.
+  At the bar lines the commands to the two robots were a median of 1 ms apart
+  in each piece, and 62 ms and 104 ms at most. This is the concert in the demo.
+- The code in this repository is the earlier version. It follows a steady
+  pulse, plays the open A string, and has run the four-beat piece only with the
+  simulated arm and the strikers switched off. The clock that follows changes
+  of tempo and the changes of string are not included yet.
 - The gesture rules were derived from one conductor's recordings. This is not a
   general recognizer of conducting patterns.
 - This is soft real-time Python software, not a calibrated timing system.
