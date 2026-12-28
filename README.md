@@ -32,8 +32,9 @@ from the conductor.
 
 [Watch the demo](media/demo.mp4). The video explains the system in three steps.
 Then a person conducts *Twinkle, Twinkle, Little Star* and *Arirang* live and
-changes the tempo, and both robots follow. The line under the pictures is the
-tempo that the system reads from the conductor's hand.
+changes the tempo, and both robots follow. The screen shows the conductor as
+the program reads him, the two robots, the score with the bar being played, the
+clock, and the tempo of each bar as read from the conductor's hand.
 
 The demo was recorded with a later version of the system than the code in this
 repository; see Results and limits.
@@ -136,9 +137,11 @@ the local machine and are ignored by Git. There is no upload functionality.
   sounds began have not been measured.
 - With a later version of the system both pieces were played on the robots
   under live conducting with changes of tempo, the cello on three open strings:
-  *Twinkle* between 53 and 107 beats per minute, *Arirang* between 43 and 91.
-  At the bar lines the commands to the two robots were a median of 1 ms apart
-  in each piece, and 62 ms and 104 ms at most. This is the concert in the demo.
+  *Twinkle* between 54 and 103 beats per minute, *Arirang* between 54 and 87.
+  At the bar lines the commands to the two robots were a median of less than
+  1 ms apart in each piece, and 19 ms and 75 ms at most. This is the concert in
+  the demo. In an earlier concert the tempo ranged from 43 to 107 beats per
+  minute.
 - The code in this repository is the earlier version. It follows a steady
   pulse, plays the open A string, and has run the four-beat piece only with the
   simulated arm and the strikers switched off. The clock that follows changes
